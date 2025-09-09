@@ -1,0 +1,5 @@
+locators\HomePageLocators.class
+actions\HomePageActions.class
+locators\LoginPageLocators.class
+utils\HelperClass.class
+actions\LoginPageActions.class

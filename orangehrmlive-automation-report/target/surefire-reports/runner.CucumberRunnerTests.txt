@@ -1,0 +1,22 @@
+-------------------------------------------------------------------------------
+Test set: runner.CucumberRunnerTests
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 3, Skipped: 0, Time elapsed: 0.997 s <<< FAILURE! - in runner.CucumberRunnerTests
+Login to HRM Application.Login with valid credentials  Time elapsed: 0.126 s  <<< ERROR!
+java.lang.RuntimeException: Driver não inicializado! Chame HelperClass.setUpDriver() primeiro.
+	at utils.HelperClass.openPage(HelperClass.java:25)
+	at definitions.LoginPageDefinitions.loginTest(LoginPageDefinitions.java:18)
+	at ✽.User is on HRMLogin page "https://opensource-demo.orangehrmlive.com/"(file:///C:/Users/laila.bernardon/IdeaProjects/orangehrmlive-automation-report/src/test/resources/features/LoginPage.feature:4)
+
+Login to HRM Application.Login with invalid credentials #1  Time elapsed: 0.01 s  <<< ERROR!
+java.lang.RuntimeException: Driver não inicializado! Chame HelperClass.setUpDriver() primeiro.
+	at utils.HelperClass.openPage(HelperClass.java:25)
+	at definitions.LoginPageDefinitions.loginTest(LoginPageDefinitions.java:18)
+	at ✽.User is on HRMLogin page "https://opensource-demo.orangehrmlive.com/"(file:///C:/Users/laila.bernardon/IdeaProjects/orangehrmlive-automation-report/src/test/resources/features/LoginPage.feature:4)
+
+Login to HRM Application.Login with invalid credentials #2  Time elapsed: 0.009 s  <<< ERROR!
+java.lang.RuntimeException: Driver não inicializado! Chame HelperClass.setUpDriver() primeiro.
+	at utils.HelperClass.openPage(HelperClass.java:25)
+	at definitions.LoginPageDefinitions.loginTest(LoginPageDefinitions.java:18)
+	at ✽.User is on HRMLogin page "https://opensource-demo.orangehrmlive.com/"(file:///C:/Users/laila.bernardon/IdeaProjects/orangehrmlive-automation-report/src/test/resources/features/LoginPage.feature:4)
+
